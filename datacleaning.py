@@ -47,7 +47,8 @@ dataframe["senioridade"] = dataframe['senioridade'].replace(substituir_seniorida
 substituir_contrato = {
     "FT": "Tempo Integral",
     "PT": 'Tempo Parcial',
-    "CT": "Freela"
+    "CT": "Contrato",
+    "FL": "Freela"
 }
 
 dataframe['contrato'] = dataframe['contrato'].replace(substituir_contrato)
