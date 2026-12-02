@@ -4,6 +4,10 @@ An end-to-end data analysis project built during **Alura's Data Immersion** prog
 
 🔗 **Live app:** https://projeto-dados-alura.streamlit.app/
 
+> The app is hosted on Streamlit Community Cloud and goes to sleep after a period without visits. If it is asleep, click **"Yes, get this app back up!"** and wait a few seconds, or check the screenshots below.
+
+<img width="1853" height="776" alt="Dashboard overview: filters, KPI cards and charts" src="https://github.com/user-attachments/assets/271aef7b-d3ab-4938-9480-deed68652981" />
+
 ---
 
 ## 🎯 Goal
@@ -56,12 +60,11 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 📸 Preview
+## 📸 More Screenshots
 
-<img width="1853" height="776" alt="Dashboard overview" src="https://github.com/user-attachments/assets/271aef7b-d3ab-4938-9480-deed68652981" />
 <img width="1521" height="465" alt="Charts" src="https://github.com/user-attachments/assets/0f42e1d8-056a-4f16-924a-15be9d723c15" />
 <img width="1530" height="484" alt="Detailed table" src="https://github.com/user-attachments/assets/00d72f71-d51a-4da5-9aee-69ad69ef5b39" />
 
 ## 👩‍💻 Author
 
-**Beatriz Almeida** · [GitHub](https://github.com/beatrizgba) · [Email](mailto:beatrizgbalmeida@gmail.com)
+**Beatriz Almeida** · [LinkedIn](https://www.linkedin.com/in/beatrizgbalmeida/) · [GitHub](https://github.com/beatrizgba) · [Email](mailto:beatrizgbalmeida@gmail.com)
